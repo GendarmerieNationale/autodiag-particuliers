@@ -22,7 +22,7 @@
   {
     "id": "ext_cloture_verrou",
     "section": "Extérieurs",
-    "text": "Ces ouvrants se verrouillent-ils électriquement ou manuellement (à l'aide d'une clef) ?",
+    "text": "Ce portail/portillon se verrouille-t-il électriquement ou manuellement (à l'aide d'une clef) ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "ext_cloture_ferme_absence" },
@@ -32,7 +32,7 @@
   {
     "id": "ext_cloture_ferme_absence",
     "section": "Extérieurs",
-    "text": "Fermez-vous vos ouvrants à clef lorsque vous quittez votre logement ?",
+    "text": "Fermez-vous votre portail/portillon à clef lorsque vous quittez votre logement ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "ext_cloture_ferme_soir" },
@@ -42,7 +42,7 @@
   {
     "id": "ext_cloture_ferme_soir",
     "section": "Extérieurs",
-    "text": "Fermez-vous vos ouvrants à clef lorsque vous rentrez le soir ?",
+    "text": "Fermez-vous votre portail/portillon à clef lorsque vous rentrez le soir ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "ext_visiophone" },
@@ -94,8 +94,8 @@
   {
     "id": "int_porte_a2p",
     "section": "Façades & Intérieur",
-    "text": "Le niveau de résistance de votre porte d'entrée et sa serrure sont-ils certifiés anti-effraction (A2P/CR3 ou équivalent) ?",
-    "info": "La certification A2P ou CR3 garantit une résistance éprouvée à l'effraction. Vérifiez sur votre porte ou dans vos documents de garantie.",
+    "text": "Votre porte d'entrée et sa serrure sont-elles anti-effraction ?",
+    "info": "Une porte anti-effraction résiste aux tentatives d'intrusion. Vérifiez sur votre porte ou dans vos documents de garantie.",
     "type": "yesno_sais_pas",
     "options": {
       "oui": { "points": 1, "nextId": "int_volets" },
@@ -120,7 +120,7 @@
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "int_alarme_telesurveil" },
-      "non": { "points": 0, "nextId": "int_detect_ouvrant" }
+      "non": { "points": 0, "nextId": "quotidien_voisins" }
     }
   },
   {
@@ -136,7 +136,7 @@
   {
     "id": "int_detect_ouvrant",
     "section": "Façades & Intérieur",
-    "text": "Avez-vous de la détection à l'ouverture (reliée à votre alarme) sur vos ouvrants non résistants à l'effraction ?",
+    "text": "Avez-vous de la détection à l'ouverture (reliée à votre alarme) sur vos portes et fenêtres non résistantes à l'effraction ?",
     "info": "Même sans volets ou porte certifiée, un détecteur d'ouverture couplé à l'alarme dissuade et alerte efficacement.",
     "type": "yesno",
     "options": {
@@ -147,7 +147,7 @@
   {
     "id": "int_detect_volumetrique",
     "section": "Façades & Intérieur",
-    "text": "Avez-vous des détecteurs volumétriques installés face à vos ouvrants ?",
+    "text": "Avez-vous des détecteurs volumétriques installés face à vos portes et fenêtres ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "quotidien_voisins" },
@@ -303,6 +303,16 @@
     "id": "quotidien_objets_ranges",
     "section": "Votre Quotidien",
     "text": "Rangez-vous ces objets dans un tiroir ou hors de vue ?",
+    "type": "yesno",
+    "options": {
+      "oui": { "points": 1, "nextId": "quotidien_chien" },
+      "non": { "points": 0, "nextId": "quotidien_chien" }
+    }
+  },
+  {
+    "id": "quotidien_chien",
+    "section": "Votre Quotidien",
+    "text": "Avez-vous un chien ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "quotidien_porte_nuit" },

@@ -12,12 +12,12 @@
   "ext_eclairage_detect": "Installez des éclairages à détection de mouvement en façade : ils surprennent les intrus et alertent le voisinage.",
   "ext_cameras": "Posez des caméras extérieures pour surveiller vos abords. Affichez une signalétique indiquant leur présence (effet dissuasif).",
 
-  "int_porte_a2p": "Remplacez votre porte d'entrée par un modèle certifié A2P ou CR3 : c'est la première barrière contre l'effraction. Consultez un serrurier certifié.",
+  "int_porte_a2p": "Remplacez votre porte d'entrée par un modèle certifié anti-effraction : c'est la première barrière contre l'effraction. Consultez un serrurier certifié.",
   "int_volets": "Équipez vos fenêtres et portes-fenêtres de volets (battants, roulants ou persiennes) : ils retardent et dissuadent l'intrusion.",
   "int_alarme": "Installez un système d'alarme anti-intrusion certifié. En cas d'activation, il doit pouvoir alerter votre téléphone ou un opérateur de télésurveillance.",
   "int_alarme_telesurveil": "Connectez votre alarme à un opérateur de télésurveillance ou à votre téléphone portable pour une réaction rapide en cas d'intrusion.",
   "int_detect_ouverture": "Posez des détecteurs d'ouverture sur vos portes et fenêtres : ils déclenchent l'alarme dès la tentative d'effraction.",
-  "int_detect_volumetrique": "Installez des détecteurs volumétriques orientés vers vos ouvrants (portes, fenêtres) pour détecter tout mouvement intérieur suspect.",
+  "int_detect_volumetrique": "Installez des détecteurs volumétriques orientés vers vos portes et fenêtres pour détecter tout mouvement intérieur suspect.",
 
   "quotidien_voisins": "Prenez contact avec vos voisins : un réseau de vigilance informel entre riverains est l'un des moyens les plus efficaces de prévention.",
   "quotidien_vacances_rs": "Ne communiquez jamais vos dates de vacances sur les réseaux sociaux : ces informations sont exploitées par les cambrioleurs pour cibler les logements vides.",
@@ -48,9 +48,9 @@
   "acces_interphone": "Demandez à votre syndic l'installation d'un visiophone : il permet d'identifier les visiteurs avant d'ouvrir la porte d'entrée de l'immeuble.",
   "acces_cameras_hall": "Suggérez à votre syndic l'installation de caméras dans le hall : elles dissuadent les intrusions et facilitent les enquêtes en cas d'incident.",
 
-  "log_porte_paliere": "Remplacez votre porte palière par un modèle anti-effraction 3 points : c'est la protection la plus efficace contre les effractions en appartement.",
-  "log_oeilleton": "Installez un œilleton grand-angle sur votre porte palière pour identifier vos visiteurs sans ouvrir.",
-  "log_sonnette": "Équipez-vous d'une sonnette ou d'un visiophone près de votre porte palière pour contrôler vos accès.",
+  "log_porte_paliere": "Remplacez votre porte d'entrée logement par un modèle anti-effraction 3 points : c'est la protection la plus efficace contre les effractions en appartement.",
+  "log_oeilleton": "Installez un œilleton grand-angle sur votre porte d'entrée logement pour identifier vos visiteurs sans ouvrir.",
+  "log_sonnette": "Équipez-vous d'une sonnette ou d'un visiophone près de votre porte d'entrée logement pour contrôler vos accès.",
   "log_alarme": "Installez une alarme anti-intrusion dans votre appartement, même en immeuble : rapprochez-vous de votre syndic pour connaître la réglementation et les modalités d'installation.",
   "log_alarme_detect_porte": "Posez un détecteur d'ouverture sur votre porte d'entrée : il déclenchera l'alarme dès la tentative d'effraction.",
   "log_detect_volumetrique": "Orientez vos détecteurs volumétriques vers vos entrées et fenêtres pour une couverture maximale de votre appartement.",
@@ -61,6 +61,6 @@
   "appt_vacances_rs": "Ne publiez jamais vos dates de vacances sur les réseaux sociaux : ces informations sont exploitées par les cambrioleurs.",
   "appt_vacances_clef": "Confiez une clef à un voisin ou un proche de confiance pour qu'il puisse vérifier votre appartement et relever le courrier pendant vos absences.",
   "appt_vacances_clef_paillasson": "Ne cachez jamais vos clefs sous le paillasson ou dans une cachette : c'est le premier endroit contrôlé par un cambrioleur.",
-  "appt_vacances_volets": "Fermez vos volets avant de partir en vacances pour renforcer la sécurité physique de vos ouvrants.",
+  "appt_vacances_volets": "Fermez vos volets avant de partir en vacances pour renforcer la sécurité physique de vos portes et fenêtres.",
   "appt_heures_clef": "Même pour une courte absence, ne laissez jamais vos clefs dans une cachette à l'extérieur. Remettez-les directement en main propre."
 }
