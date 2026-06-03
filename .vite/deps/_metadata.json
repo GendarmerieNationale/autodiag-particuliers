@@ -2,7 +2,31 @@
   "hash": "85a034d7",
   "configHash": "580a943e",
   "lockfileHash": "f0d06231",
-  "browserHash": "de7dc71f",
-  "optimized": {},
-  "chunks": {}
+  "browserHash": "af18c82d",
+  "optimized": {
+    "@gouvminint/vue-dsfr": {
+      "src": "../../node_modules/@gouvminint/vue-dsfr/dist/vue-dsfr.js",
+      "file": "@gouvminint_vue-dsfr.js",
+      "fileHash": "2096ad56",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "28cc8f05",
+      "needsInterop": false
+    },
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "e3f8eafe",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "vue.runtime.esm-bundler-DaROHT9e": {
+      "file": "vue.runtime.esm-bundler-DaROHT9e.js",
+      "isDynamicEntry": false
+    }
+  }
 }

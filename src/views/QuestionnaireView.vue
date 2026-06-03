@@ -341,7 +341,7 @@ function goNext() {
 
     if (isFinishing.value) {
       finishQuestionnaire()
-      router.push('/recapitulatif')
+      router.push('/resultat')
     } else {
       currentSectionIdx.value++
       initSection(nextSectionFirstId.value)

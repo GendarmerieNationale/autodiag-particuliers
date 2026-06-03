@@ -154,7 +154,7 @@ async function downloadDiagnostic() {
     const questions = allQuestions.value
     const date = new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
     const logementLabel = { maison: 'Maison individuelle', appartement: 'Appartement' }[state.logementType] || '—'
-    const locLabel = { ville: 'Ville', petite_commune: 'Petite commune', campagne: 'Campagne', lotissement: 'Lotissement' }[state.localisation] || '—'
+    const locLabel = { ville: 'Ville', campagne: 'Campagne' }[state.localisation] || '—'
     const levelLabel = { excellent: 'Bonne sécurité', moyen: 'Sécurité moyenne', faible: 'Sécurité insuffisante' }[level.value] || '—'
     const levelRgb = { excellent: [31, 141, 73], moyen: [179, 64, 0], faible: [206, 5, 0] }[level.value] || [0, 0, 145]
     const ansLabel = v => v === 'oui' ? 'Oui' : v === 'non' ? 'Non' : 'Je ne sais pas'

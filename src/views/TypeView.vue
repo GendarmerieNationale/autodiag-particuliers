@@ -112,10 +112,8 @@ const logementOptions = [
 ]
 
 const localisationOptions = [
-  { value: 'ville',          label: 'Ville',          icon: 'ri-building-4-line' },
-  { value: 'petite_commune', label: 'Petite commune',  icon: 'ri-community-line'  },
-  { value: 'campagne',       label: 'Campagne',        icon: 'ri-tree-line'       },
-  { value: 'lotissement',    label: 'Lotissement',     icon: 'ri-layout-grid-line'},
+  { value: 'ville',    label: 'Ville',    icon: 'ri-building-4-line' },
+  { value: 'campagne', label: 'Campagne', icon: 'ri-tree-line'       },
 ]
 
 const ouiNonOptions = [
@@ -240,14 +238,8 @@ function continuer() {
 
 .type-choices--loc {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   margin-bottom: 1.5rem;
-}
-
-@media (max-width: 480px) {
-  .type-choices--loc {
-    grid-template-columns: repeat(2, 1fr);
-  }
 }
 
 .type-loc__questions {
