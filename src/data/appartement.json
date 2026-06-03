@@ -114,7 +114,7 @@
   {
     "id": "log_porte_paliere",
     "section": "Votre Logement",
-    "text": "Votre porte palière est-elle une porte anti-effraction 3 points ?",
+    "text": "Votre porte d'entrée logement est-elle une porte anti-effraction 3 points ?",
     "info": "Une porte 3 points verrouille simultanément en haut, au centre et en bas. Elle est bien plus résistante qu'une porte à serrure simple.",
     "type": "yesno",
     "options": {
@@ -125,7 +125,7 @@
   {
     "id": "log_oeilleton",
     "section": "Votre Logement",
-    "text": "Avez-vous un œilleton sur votre porte palière ?",
+    "text": "Avez-vous un œilleton sur votre porte d'entrée logement ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "log_sonnette" },
@@ -135,7 +135,7 @@
   {
     "id": "log_sonnette",
     "section": "Votre Logement",
-    "text": "Avez-vous une sonnette près de votre porte palière ?",
+    "text": "Avez-vous une sonnette près de votre porte d'entrée logement ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "log_alarme" },
@@ -249,6 +249,16 @@
     "id": "appt_vacances_volets",
     "section": "Votre Quotidien",
     "text": "Lorsque vous partez en vacances, fermez-vous tous vos volets ?",
+    "type": "yesno",
+    "options": {
+      "oui": { "points": 1, "nextId": "appt_chien" },
+      "non": { "points": 0, "nextId": "appt_chien" }
+    }
+  },
+  {
+    "id": "appt_chien",
+    "section": "Votre Quotidien",
+    "text": "Avez-vous un chien ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 1, "nextId": "appt_heures_clef" },

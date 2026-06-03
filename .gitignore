@@ -40,6 +40,7 @@ __screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
+.vite/
 
 test-results/
 playwright-report/
