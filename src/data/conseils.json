@@ -16,7 +16,7 @@
   "int_volets": "Équipez vos fenêtres et portes-fenêtres de volets (battants, roulants ou persiennes) : ils retardent et dissuadent l'intrusion.",
   "int_alarme": "Installez un système d'alarme anti-intrusion certifié. En cas d'activation, il doit pouvoir alerter votre téléphone ou un opérateur de télésurveillance.",
   "int_alarme_telesurveil": "Connectez votre alarme à un opérateur de télésurveillance ou à votre téléphone portable pour une réaction rapide en cas d'intrusion.",
-  "int_detect_ouverture": "Posez des détecteurs d'ouverture sur vos portes et fenêtres : ils déclenchent l'alarme dès la tentative d'effraction.",
+  "int_detect_ouvrant": "Posez des détecteurs d'ouverture sur vos portes et fenêtres : ils déclenchent l'alarme dès la tentative d'effraction.",
   "int_detect_volumetrique": "Installez des détecteurs volumétriques orientés vers vos portes et fenêtres pour détecter tout mouvement intérieur suspect.",
 
   "quotidien_voisins": "Prenez contact avec vos voisins : un réseau de vigilance informel entre riverains est l'un des moyens les plus efficaces de prévention.",
