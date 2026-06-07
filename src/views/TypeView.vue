@@ -126,9 +126,7 @@ const logementOptions = [
 
 const localisationOptions = [
   { value: 'ville', label: 'Ville', icon: 'ri-building-4-line' },
-  { value: 'petite_commune', label: 'Petite commune', icon: 'ri-community-line' },
   { value: 'campagne', label: 'Campagne', icon: 'ri-tree-line' },
-  { value: 'lotissement', label: 'Lotissement', icon: 'ri-layout-grid-line' },
 ]
 
 const ouiNonOptions = [

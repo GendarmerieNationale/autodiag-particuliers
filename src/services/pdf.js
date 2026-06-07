@@ -18,9 +18,7 @@ const LOGEMENT_LABELS = {
 
 const LOCALISATION_LABELS = {
   ville: 'Ville',
-  petite_commune: 'Petite commune',
   campagne: 'Campagne',
-  lotissement: 'Lotissement',
 }
 
 const LEVEL_LABELS = {
