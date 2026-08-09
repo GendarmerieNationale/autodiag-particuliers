@@ -67,8 +67,7 @@
     "options": {
       "oui": { "points": 1, "nextId": "acces_controle" },
       "non": { "points": 0, "nextId": "acces_controle" }
-    },
-    "sectionEnd": true
+    }
   },
   {
     "id": "acces_controle",
@@ -108,8 +107,7 @@
     "options": {
       "oui": { "points": 1, "nextId": "log_porte_paliere" },
       "non": { "points": 0, "nextId": "log_porte_paliere" }
-    },
-    "sectionEnd": true
+    }
   },
   {
     "id": "log_porte_paliere",
@@ -221,8 +219,7 @@
     "options": {
       "oui": { "points": 1, "nextId": "appt_vacances_rs" },
       "non": { "points": 0, "nextId": "appt_vacances_rs" }
-    },
-    "sectionEnd": true
+    }
   },
   {
     "id": "appt_vacances_rs",
@@ -285,7 +282,6 @@
       "oui": { "points": 0, "nextId": null },
       "non": { "points": 1, "nextId": null }
     },
-    "sectionEnd": true,
     "isLast": true
   }
 ]
