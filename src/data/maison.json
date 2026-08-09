@@ -88,8 +88,7 @@
     "options": {
       "oui": { "points": 1, "nextId": "int_porte_a2p" },
       "non": { "points": 0, "nextId": "int_porte_a2p" }
-    },
-    "sectionEnd": true
+    }
   },
   {
     "id": "int_porte_a2p",
@@ -152,8 +151,7 @@
     "options": {
       "oui": { "points": 1, "nextId": "quotidien_voisins" },
       "non": { "points": 0, "nextId": "quotidien_voisins" }
-    },
-    "sectionEnd": true
+    }
   },
   {
     "id": "quotidien_voisins",
@@ -328,7 +326,6 @@
       "oui": { "points": 1, "nextId": null },
       "non": { "points": 0, "nextId": null }
     },
-    "sectionEnd": true,
     "isLast": true
   }
 ]
