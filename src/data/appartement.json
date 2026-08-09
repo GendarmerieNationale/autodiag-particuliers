@@ -116,10 +116,11 @@
     "section": "Votre Logement",
     "text": "Votre porte d'entrée logement est-elle une porte anti-effraction 3 points ?",
     "info": "Une porte 3 points verrouille simultanément en haut, au centre et en bas. Elle est bien plus résistante qu'une porte à serrure simple.",
-    "type": "yesno",
+    "type": "yesno_sais_pas",
     "options": {
       "oui": { "points": 1, "nextId": "log_oeilleton" },
-      "non": { "points": 0, "nextId": "log_oeilleton" }
+      "non": { "points": 0, "nextId": "log_oeilleton" },
+      "sais_pas": { "points": 0, "nextId": "log_oeilleton" }
     }
   },
   {
@@ -208,8 +209,18 @@
     "text": "Garez-vous votre véhicule sur la voie publique ?",
     "type": "yesno",
     "options": {
-      "oui": { "points": 0, "nextId": "appt_vacances_rs" },
+      "oui": { "points": 0, "nextId": "log_parking_eclaire" },
       "non": { "points": 1, "nextId": "appt_vacances_rs" }
+    }
+  },
+  {
+    "id": "log_parking_eclaire",
+    "section": "Votre Logement",
+    "text": "Garez-vous votre véhicule sur un endroit éclairé ?",
+    "type": "yesno",
+    "options": {
+      "oui": { "points": 1, "nextId": "appt_vacances_rs" },
+      "non": { "points": 0, "nextId": "appt_vacances_rs" }
     },
     "sectionEnd": true
   },

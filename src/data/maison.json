@@ -245,7 +245,7 @@
     "text": "Avez-vous un garage ?",
     "type": "yesno",
     "options": {
-      "oui": { "points": 0, "nextId": "quotidien_garage_stationnement" },
+      "oui": { "points": 1, "nextId": "quotidien_garage_stationnement" },
       "non": { "points": 0, "nextId": "quotidien_vehicule_verrouille" }
     }
   },
@@ -292,7 +292,7 @@
   {
     "id": "quotidien_objets_valeur",
     "section": "Votre Quotidien",
-    "text": "Le soir en rentrant, déposez-vous vos sacs, portefeuille ou clefs de voiture bien en vue près de la porte d'entrée ?",
+    "text": "Le soir en rentrant, déposez-vous vos sacs, portefeuille ou clefs de voiture près de la porte d'entrée ?",
     "type": "yesno",
     "options": {
       "oui": { "points": 0, "nextId": "quotidien_objets_ranges" },
